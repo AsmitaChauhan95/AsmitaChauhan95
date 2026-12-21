@@ -7,7 +7,7 @@
 - 🔭 I'm currently working on **Data Analytics, Exploratory Data Analysis (EDA) & Power BI Dashboard Projects**
 - 🌱 I'm currently learning **Advanced SQL, Statistics & Machine Learning basics**
 - 👯 I'm looking to collaborate on **Data Analysis & Data Visualization Projects**
-- 🥺 I'm looking for help with **Work From Home Opportunities as a Data Analyst**
+- 🥺 I'm looking for help with **Data Analyst | Open to On-site, Hybrid & Work From Home roles**
 - 💬 Ask me anything about **Data Analysis, Python, SQL & Power BI**
 - 📫 How to reach me: [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:asmitachauhan.ju@gmail.com)
 - 📍 Location: Hyderabad, Telangana, India
