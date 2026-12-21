@@ -46,6 +46,8 @@
 
 - 🔗 [IVF Treatment Success Rate Analysis](https://github.com/AsmitaChauhan95/IVF-Treatment-Success-Rate-Analysis): Python, SQL & Power BI
 - 🔗 [E-Commerce Sales Analysis Project](https://github.com/AsmitaChauhan95/E_Comm_Sales_Ana_Pro): sales analysis & dashboard
+- 🔗 [Employee Attrition Analysis Project](https://github.com/AsmitaChauhan95/Employee-_Attrition-_Analysis-_project): Python, Jupyter Notebook
+- 🔗 [Lead Data Analysis Project](https://github.com/AsmitaChauhan95/Lead-Data-Analysis-Project): Python, Jupyter Notebook
 - 🔗 Zomato Data Analysis: Python, Pandas & Matplotlib
 - 🔗 Amazon Sales Dashboard: Power BI
 - 🔗 Titanic EDA: Jupyter Notebook
